@@ -1,0 +1,356 @@
+:root {
+    --maximus-primary: #1d4ed8;
+    --maximus-primary-dark: #1e40af;
+    --maximus-primary-soft: #eff6ff;
+    --maximus-accent: #84cc16;
+    --maximus-accent-dark: #65a30d;
+    --maximus-ink: #0f172a;
+    --maximus-muted: #64748b;
+    --maximus-surface: #f8fafc;
+    --maximus-border: #e2e8f0;
+
+    --bs-primary: #1d4ed8;
+    --bs-primary-rgb: 29, 78, 216;
+    --bs-body-color: var(--maximus-ink);
+    --bs-body-bg: #ffffff;
+    --bs-link-color: var(--maximus-primary);
+    --bs-link-hover-color: var(--maximus-primary-dark);
+    --bs-border-color: var(--maximus-border);
+}
+
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--maximus-ink);
+    background-color: #ffffff;
+}
+
+.btn-primary {
+    --bs-btn-bg: var(--maximus-primary);
+    --bs-btn-border-color: var(--maximus-primary);
+    --bs-btn-hover-bg: var(--maximus-primary-dark);
+    --bs-btn-hover-border-color: var(--maximus-primary-dark);
+    --bs-btn-active-bg: var(--maximus-primary-dark);
+    --bs-btn-active-border-color: var(--maximus-primary-dark);
+    --bs-btn-focus-shadow-rgb: 29, 78, 216;
+}
+
+.btn-accent {
+    --bs-btn-color: #1a2e05;
+    --bs-btn-bg: var(--maximus-accent);
+    --bs-btn-border-color: var(--maximus-accent);
+    --bs-btn-hover-color: #1a2e05;
+    --bs-btn-hover-bg: var(--maximus-accent-dark);
+    --bs-btn-hover-border-color: var(--maximus-accent-dark);
+    --bs-btn-active-color: #1a2e05;
+    --bs-btn-active-bg: var(--maximus-accent-dark);
+    --bs-btn-active-border-color: var(--maximus-accent-dark);
+    font-weight: 600;
+}
+
+.text-primary-brand {
+    color: var(--maximus-primary);
+}
+
+.text-accent {
+    color: var(--maximus-accent-dark);
+}
+
+.bg-brand-soft {
+    background-color: var(--maximus-primary-soft);
+}
+
+.hero {
+    background: linear-gradient(135deg, var(--maximus-primary) 0%, #1e3a8a 100%);
+    color: #ffffff;
+}
+
+.hero .lead {
+    color: #dbeafe;
+}
+
+.card {
+    border-color: var(--maximus-border);
+}
+
+.auth-card {
+    max-width: 460px;
+}
+
+.auth-shell {
+    min-height: calc(100vh - 72px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2.5rem 1rem;
+    background-color: var(--maximus-surface);
+}
+
+.site-footer {
+    background-color: var(--maximus-ink);
+    color: #cbd5e1;
+}
+
+.site-footer a {
+    color: #e2e8f0;
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    color: var(--maximus-accent);
+}
+
+.brand-mark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 0.5rem;
+    background-color: var(--maximus-accent);
+    color: #1a2e05;
+    font-weight: 700;
+}
+
+.step-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 999px;
+    background-color: var(--maximus-primary-soft);
+    color: var(--maximus-primary);
+    font-weight: 700;
+}
+
+.job-content {
+    color: var(--maximus-muted);
+    line-height: 1.85;
+}
+
+.job-content :last-child {
+    margin-bottom: 0;
+}
+
+.object-fit-contain {
+    object-fit: contain;
+}
+
+.app-stat-card {
+    height: 100%;
+    padding: 1rem 1.15rem;
+    border: 1px solid var(--maximus-border);
+    border-left: 4px solid var(--app-tone, var(--maximus-primary));
+    border-radius: 1rem;
+    background-color: #ffffff;
+    box-shadow: 0 16px 40px -34px rgba(15, 23, 42, 0.45);
+}
+
+.app-stat-card.tone-primary { --app-tone: #1d4ed8; }
+.app-stat-card.tone-info { --app-tone: #0891b2; }
+.app-stat-card.tone-warning { --app-tone: #d97706; }
+.app-stat-card.tone-success { --app-tone: #16a34a; }
+
+.app-stat-label {
+    color: var(--maximus-muted);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.app-stat-value {
+    margin-top: 0.15rem;
+    font-size: 1.75rem;
+    font-weight: 750;
+    line-height: 1.1;
+}
+
+.app-stat-hint {
+    margin-top: 0.2rem;
+    color: var(--maximus-muted);
+    font-size: 0.75rem;
+}
+
+.application-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+}
+
+.application-tab {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.35rem 0.75rem;
+    border: 1px solid var(--maximus-border);
+    border-radius: 999px;
+    background-color: #ffffff;
+    color: #475569;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.application-tab:hover {
+    border-color: var(--maximus-primary);
+    color: var(--maximus-primary);
+}
+
+.application-tab.is-active {
+    border-color: var(--maximus-primary);
+    background-color: var(--maximus-primary);
+    color: #ffffff;
+}
+
+.application-tab-count {
+    padding: 0 0.4rem;
+    border-radius: 999px;
+    background-color: rgba(15, 23, 42, 0.08);
+    font-size: 0.68rem;
+    line-height: 1.5;
+}
+
+.application-tab.is-active .application-tab-count {
+    background-color: rgba(255, 255, 255, 0.25);
+    color: #ffffff;
+}
+
+.application-card {
+    transition: box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.application-card:hover {
+    box-shadow: 0 0.75rem 1.75rem -0.75rem rgba(15, 23, 42, 0.25) !important;
+}
+
+.application-progress {
+    display: flex;
+    margin: 0.75rem 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.application-progress-step {
+    position: relative;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.4rem;
+    text-align: center;
+    font-size: 0.72rem;
+    color: var(--maximus-muted);
+}
+
+.application-progress-step::before {
+    content: "";
+    position: absolute;
+    top: 0.42rem;
+    left: calc(-50% + 0.55rem);
+    right: calc(50% + 0.55rem);
+    height: 2px;
+    background-color: var(--maximus-border);
+}
+
+.application-progress-step:first-child::before {
+    display: none;
+}
+
+.application-progress-marker {
+    width: 0.9rem;
+    height: 0.9rem;
+    border: 2px solid var(--maximus-border);
+    border-radius: 999px;
+    background-color: #ffffff;
+    z-index: 1;
+}
+
+.application-progress-step.is-complete .application-progress-marker {
+    border-color: var(--maximus-primary);
+    background-color: var(--maximus-primary);
+}
+
+.application-progress-step.is-complete::before,
+.application-progress-step.is-current::before {
+    background-color: var(--maximus-primary);
+}
+
+.application-progress-step.is-current .application-progress-marker {
+    border-color: var(--maximus-primary);
+    box-shadow: 0 0 0 4px rgba(29, 78, 216, 0.15);
+}
+
+.application-progress-step.is-current .application-progress-label {
+    color: var(--maximus-primary);
+    font-weight: 700;
+}
+
+.application-progress-step.is-muted {
+    opacity: 0.5;
+}
+
+.application-progress-compact {
+    margin-top: 0.5rem;
+}
+
+.application-progress-compact .application-progress-label {
+    font-size: 0.68rem;
+}
+
+.application-timeline {
+    position: relative;
+    margin: 0;
+    padding: 0 0 0 1.1rem;
+    list-style: none;
+}
+
+.application-timeline::before {
+    content: "";
+    position: absolute;
+    inset: 0 auto 0 0.3rem;
+    width: 2px;
+    background-color: var(--maximus-border);
+}
+
+.application-timeline-item {
+    position: relative;
+    padding-bottom: 1.1rem;
+}
+
+.application-timeline-item:last-child {
+    padding-bottom: 0;
+}
+
+.application-timeline-dot {
+    position: absolute;
+    top: 0.3rem;
+    left: -1.02rem;
+    width: 0.6rem;
+    height: 0.6rem;
+    border-radius: 999px;
+    box-shadow: 0 0 0 3px #dbeafe;
+}
+
+.app-empty-mark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 3rem;
+    height: 3rem;
+    border-radius: 0.9rem;
+    background-color: var(--maximus-primary-soft);
+    color: var(--maximus-primary);
+    font-weight: 800;
+}
+
+@media (max-width: 575.98px) {
+    .application-progress-label {
+        font-size: 0.6rem;
+    }
+
+    .application-progress-compact .application-progress-label {
+        display: none;
+    }
+}
